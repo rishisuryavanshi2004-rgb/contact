@@ -10,7 +10,12 @@
   <div class="contact-container">
     <h1>📞 Contact to Rishi</h1>
     <p>Welcome to my page.</p>
- <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+
+    <form action="https://formsubmit.co/rishisuryavanshi2004@gmail.com" method="POST">
+
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+
       <div class="form-group">
         <label for="name">Name</label>
         <input type="text" id="name" name="name" placeholder="Your Name" required>
@@ -30,6 +35,7 @@
         <label for="message">Message</label>
         <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
       </div>
+
       <button type="submit">Send Message</button>
     </form>
   </div>
